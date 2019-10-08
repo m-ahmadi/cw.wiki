@@ -1,6 +1,6 @@
 Trading session of a particular symbol is passed to the Charting Library in the `session` field of the symbol information.
 Session time format is `HHMM-HHMM` in the Charting Library.
-E.g., A session that starts at 9:30am and ends at 4:00 pm should look like `0930-1600`.
+E.g., A session that starts at 9:30am and ends at 4:00pm should look like `0930-1600`.
 There is a special case for symbols traded 24/7 (e.g., Bitcoin and other cryptocurrencies): the session string should be `24x7`.
 
 Session time is expected to be in **exchange time zone**.
