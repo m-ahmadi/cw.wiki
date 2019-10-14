@@ -140,4 +140,4 @@ Possible values of some properties:
 * `horzLabelsAlign`: `["center", "left", "right"]`
 * `vertLabelsAlign`: `["top", "middle", "bottom"]`
 * `leftEnd`, `rightEnd`: `[0 (Normal), 1 (Arrow)]`
-* `bars_pattern` - `mode`: `[0 (HL Bars, 1 (Line-Close), 2 (OC Bars), 3 (Line-Open), 4 (Line-High), 5 (Line-Low), 6 (Line-HL/2)]`
+* `bars_pattern` - `mode`: `[0 (HL Bars), 1 (Line-Close), 2 (OC Bars), 3 (Line-Open), 4 (Line-High), 5 (Line-Low), 6 (Line-HL/2)]`
