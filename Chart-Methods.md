@@ -300,7 +300,7 @@ Sets visibility of an entity with a passed ID.
         * `no-scale` - do not attach the study to any price scale. The study will be added in 'No Scale' mode
         * `as-series` - attach the study to the price scale where the main series is attached (it is only applicable the study is added to the pane with the main series)
 
-See [here|(Panes-And-Scales-Behavior)] more information about panes and scales behavior in relation to studies..
+See [Panes-And-Scales-Behavior](Panes-And-Scales-Behavior) for more information about panes and scales behavior in relation to studies.
 
 Returns a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) to `entityId` of the created study.
 
