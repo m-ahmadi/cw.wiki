@@ -298,7 +298,7 @@ Sets visibility of an entity with a passed ID.
         * `left` - attach the study to the left price scale
         * `right` - attach the study to the right price scale
         * `no-scale` - do not attach the study to any price scale. The study will be added in 'No Scale' mode
-        * `as-series` - attach the study to the price scale where the main series is attached (it is only applicable the study is added to the pane with the main series)
+        * `as-series` - attach the study to the price scale where the main series is attached (it is only applicable if the study is added to the pane with the main series)
 
 See [Panes-And-Scales-Behavior](Panes-And-Scales-Behavior) for more information about panes and scales behavior in relation to studies.
 
@@ -308,12 +308,12 @@ Returns a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 Creates a study on the main symbol. Here are the examples:
 
-* `createStudy('MACD', false, false, [14, 30, "close", 9])`
+* `createStudy('MACD', false, false, [14, 30, 'close', 9])`
 * `createStudy('Moving Average Exponential', false, false, [26])`
-* `createStudy('Stochastic', false, false, [26], null, {"%d.color" : "#FF0000"})`
+* `createStudy('Stochastic', false, false, [26], null, {"%d.color" : '#FF0000'})`
 * `chart.createStudy('Moving Average', false, false, [26], null, {'Plot.linewidth': 10})`
 
-**Remark**: The `Compare` study has 2 inputs: `[dataSource, symbol]`. Supported `dataSource` values are: `["close", "high", "low", "open"]`.
+**Remark**: The `Compare` study has 2 inputs: `[dataSource, symbol]`. Supported `dataSource` values are: `['close', 'high', 'low', 'open']`.
 
 **Remark 2**: You use `Overlay` study when you choose to `Add` series on the chart. This study has a single input -- `symbol`. Here is an example of adding a symbol:
 
@@ -324,7 +324,7 @@ Creates a study on the main symbol. Here are the examples:
 **Remark 3**: You also use the `Compare` study when you choose to compare different financial instruments. This study has two inputs -- `source` and `symbol`. Here is an example:
 
 ```javascript
-    widget.chart().createStudy('Compare', false, false, ["open", 'AAPL']);
+    widget.chart().createStudy('Compare', false, false, ['open', 'AAPL']);
 ```
 
 ### getStudyById(entityId)
